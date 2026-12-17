@@ -27,4 +27,32 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://f-seidel.de/de/midea-ieco.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://f-seidel.de/midea-ieco.html"/>
   </url>
+  <url>
+    <loc>https://f-seidel.de/sepascan-support.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://f-seidel.de/sepascan-support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://f-seidel.de/de/sepascan-support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://f-seidel.de/sepascan-support.html"/>
+  </url>
+  <url>
+    <loc>https://f-seidel.de/de/sepascan-support.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://f-seidel.de/sepascan-support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://f-seidel.de/de/sepascan-support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://f-seidel.de/sepascan-support.html"/>
+  </url>
+  <url>
+    <loc>https://f-seidel.de/sepascan-privacy.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://f-seidel.de/sepascan-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://f-seidel.de/de/sepascan-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://f-seidel.de/sepascan-privacy.html"/>
+  </url>
+  <url>
+    <loc>https://f-seidel.de/de/sepascan-privacy.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://f-seidel.de/sepascan-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://f-seidel.de/de/sepascan-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://f-seidel.de/sepascan-privacy.html"/>
+  </url>
 </urlset>
