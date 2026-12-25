@@ -143,7 +143,7 @@
 
     <span class="eyebrow">SepaScan</span>
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: 17 December 2026</p>
+    <p class="meta">Last updated: 25 December 2026</p>
 
     <div class="card">
       <h3>The short version</h3>
@@ -157,15 +157,15 @@
     <p><strong>Files.</strong> If you open or drop an image or a PDF file, SepaScan reads it, read-only, to look for QR codes. The file is never modified, copied, or uploaded.</p>
 
     <h2>How the payment details are used</h2>
-    <p>A recognised code yields the recipient, IBAN, amount, and purpose. These are shown in the app window and held in memory only while they are shown. They are <strong>never</strong> written to disk and never sent to the developer, to any third party, or to any server.</p>
-    <p><strong>Hand-over to your banking app.</strong> After recognition, SepaScan opens the details in a banking app installed on your Mac, which shows a pre-filled transfer. You review and confirm it there. SepaScan itself does not send payments and has no access to your accounts. Once the details have been passed on, the privacy practices of that banking app apply.</p>
+    <p>A recognised code yields the recipient, IBAN, amount, and purpose. These are shown in the app window and held in memory only. They may stay in memory longer than they are shown, for example so that the same code is not handed over a second time by accident. They are discarded when the app quits at the latest. SepaScan <strong>never</strong> writes them to disk and never sends them to the developer, to any third party, or to any server.</p>
+    <p><strong>Hand-over to your banking app.</strong> After recognition, SepaScan opens the details in a banking app installed on your Mac, which shows a pre-filled transfer. You review and confirm it there. Before the hand-over there is usually a short countdown, which you can cancel; a file without a notice is handed over immediately. SepaScan itself does not send payments and has no access to your accounts. Once the details have been passed on, the privacy practices of that banking app apply.</p>
     <p><strong>Copying.</strong> Only when you click a Copy button does SepaScan place a value on the clipboard. If you use Universal Clipboard on your Apple devices, macOS may make the clipboard content available to your other devices signed in with the same Apple Account. That is a system feature that SepaScan does not control.</p>
 
     <h2>Settings and diagnostic messages</h2>
     <p>SepaScan stores two settings on your Mac: whether the window stays open after a hand-over, and which camera you chose (its identifier). They are never sent anywhere. SepaScan also writes short technical messages to the macOS system log on your Mac, for example that a code was accepted. These messages never contain names, IBANs, amounts, or purposes.</p>
 
     <h2>Data retention and deletion</h2>
-    <p>Because the app keeps no payment details beyond the moment they are shown, there is nothing for the developer to retain or delete. You can revoke camera access at any time in <strong>System Settings → Privacy &amp; Security → Camera → SepaScan</strong>. The two settings above live in the app's container folder (<code>~/Library/Containers/de.f-seidel.SepaScan</code>), which you can delete after removing the app.</p>
+    <p>Because the app does not store payment details permanently, there is nothing for the developer to retain or delete. You can revoke camera access at any time in <strong>System Settings → Privacy &amp; Security → Camera → SepaScan</strong>. The two settings above live in the app's container folder (<code>~/Library/Containers/de.f-seidel.SepaScan</code>), which you can delete after removing the app.</p>
 
     <h2>No tracking, no third parties</h2>
     <p>SepaScan contains no advertising, no analytics SDKs, no crash reporters, and no third-party libraries. It uses only Apple's system frameworks. If you have enabled <strong>Share with app developers</strong> in your Mac's analytics settings, Apple may provide the developer with anonymous crash reports and usage statistics; SepaScan itself sends nothing. The app is not directed at children and collects no data from anyone.</p>
